@@ -72,8 +72,8 @@ node scripts/check-api.mjs http://localhost:4100 1.0.0 staging
 
 - Команда локального запуску: `npm ci`, копія `.env.example` → `.env`, потім `npm run dev` (порт 4100, APP_ENV=staging).
 - Параметри середовища: PORT (на Render задає платформа), NODE_ENV=production, APP_ENV (staging локально / production на Render), APP_MESSAGE="Практична 11 — Білокур Катерина, ІТ-33/4". Необов’язкова DEPLOY_REVISION для ручного розгортання.
-- Посилання на репозиторій: https://github.com/YOUR_LOGIN/node-deployment-lab11
+- Посилання на репозиторій: https://github.com/KateBilokur/node-deployment-lab11
 - Спосіб розгортання: Render, Web Service, Instance Type Free, гілка main, Build `npm ci`, Start `npm start`, Health Check Path `/ready`, Auto-Deploy — After CI Checks Pass.
-- URL API: https://YOUR-SERVICE.onrender.com/api/v1/info (Free-сервіс призупиняється без запитів; перший запит після простою може тривати до хвилини).
-- Результат перевірки версії 1.1.0: `node scripts/check-api.mjs https://YOUR-SERVICE.onrender.com 1.1.0 production` → API checks passed, revision збігається з SHA коміту «Publish API version 1.1.0».
+- URL API: https://node-deployment-lab11-k491.onrender.com/api/v1/info (Free-сервіс призупиняється без запитів; перший запит після простою може тривати до хвилини).
+- Результат перевірки версії 1.1.0: `node scripts/check-api.mjs https://node-deployment-lab11-k491.onrender.com 1.1.0 production` → API checks passed, revision збігається з SHA коміту «Publish API version 1.1.0».
 - Ресурси: Free-сервіс залишено для перевірки викладачем; платні ресурси, диск, БД і власний домен не створювалися.
